@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #121212;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: #1e1e1e;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+}
+
+header,
+section {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1,
+h2 {
+    font-family: 'Bree Serif', serif;
+    margin-bottom: 15px;
+}
+
+#dummy-head {
+    display: flex;
+    background-color: #e0f7fa;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#dummy-head img {
+    width: 150px;
+    height: auto;
+}
+
+#dummy-head div {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#dummy-head h3 {
+    color: #004d40;
+    font-family: 'Bree Serif', serif;
+}
+
+#dummy-head h4,
+#dummy-head h5 {
+    color: black;
+}
+
+#dummy-cont {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    gap: 15px;
+}
+
+#dummy-cont>div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#dummy-cont img {
+    width: 100px;
+    border-radius: 4px;
+}
+
+#dummy-cont>div>div {
+    display: flex;
+    flex-direction: column;
+    gap: 7.5px;
+}
+
+#dummy-cont h4 {
+    font-family: 'Bree Serif', serif;
+    margin-bottom: 5px;
+}
+
+#dummy-cont h5 {
+    color: #b0bec5;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    width: 100px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+@media (min-width: 768px) {
+    html {
+        background-color: #1e1e1e;
+    }
+
+    body {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    header {
+        flex: 1;
+    }
+
+    section {
+        flex: 2;
+    }
+}
